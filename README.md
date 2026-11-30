@@ -8,6 +8,8 @@ A plugin for the [herdr](https://herdr.dev) terminal app (the TUI), with a mod f
 that lets a coding agent ask you for a credential without the value ever entering the agent's
 conversation.
 
+[![An agent needs an API key, asks with herdr-secret ask, the human pastes the key into a Herdr.app dialog, and the agent only gets back OK](docs/demo.gif)](docs/demo.mp4)
+
 The agent runs one command. A form pops up in your herdr session, you type the values there,
 and they go straight into your operating system's credential store. The agent only gets back
 `OK`, `CANCELLED`, `TIMEOUT` or `FAILED`.
