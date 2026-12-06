@@ -143,6 +143,7 @@ export default class Secret extends View {
       }
       this.state = "failed";
       this.error = out.replace(/^FAILED ?/, "") || "Could not save.";
+      notify({ title: `Not saved: ${r.name}`, body: `${this.error} The agent was told that it failed.`, level: "error" });
       cx.notify();
     });
   }
