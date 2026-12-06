@@ -115,7 +115,10 @@ The dialog has the same parts as the form:
 
 Tab moves between fields, Enter moves on and saves from the last one, and Esc cancels. While a
 request waits, Herdr plays its "needs you" sound and badges the Dock icon (macOS). The dialog
-closes itself when the timeout runs out, and a toast confirms a save.
+closes itself when the timeout runs out, and a toast confirms a save (or says why it failed).
+The command palette has a "herdr-secret: open credential request" entry that opens the dialog
+by hand; with no request waiting it says so and closes itself. Esc cancels the request, the same
+as the Cancel button.
 
 `npx herdr-secret@latest` installs it, with or without the herdr TUI (see [Install](#install)).
 Without the mod, `herdr-secret ask` in a Herdr.app terminal stops at once and says how to install
